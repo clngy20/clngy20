@@ -4,7 +4,13 @@ Etudiante en **BUT2 Informatique**, parcours *Réalisation d'applications*, je s
 
 - Je code en : PHP, JS, CSS/HTML, C, C#, C++, Python
 - J'aime mélanger design (UX/UI) et développement web.
-- Contact : celianugeyre@gmail.com
+- Création numérique et le développement interactif : Blender, Unity et un peu de Unreal Engine.
+- Contact : *celianugeyre@gmail.com*
+
+📍 Clermont-Ferrand et alentours 
+📍 Le Puy-en-Velay et alentours
+
+- Fun fact : j'aime aussi construire des LEGO et des maquettes pendant mon temps libre 🎨
 <!--
 **clngy20/clngy20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
